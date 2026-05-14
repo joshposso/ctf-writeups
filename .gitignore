@@ -1,0 +1,45 @@
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editors / IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Node
+node_modules/
+
+# CTF working files — keep my scratch work out of the public repo
+scratch/
+work/
+*.local.*
+solve.py.bak
+
+# Binaries pulled from challenges (often huge, sometimes redistribution-restricted)
+*.bin
+*.elf
+*.exe
+*.out
+challenges/
+artifacts/
+
+# pcaps and memory dumps
+*.pcap
+*.pcapng
+*.dmp
+*.mem
+
+# Logs
+*.log
